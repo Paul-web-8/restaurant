@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mama's Kitchen – Authentic Nigerian cuisine in Lagos. Fresh jollof rice, swallows, grills & more. Order on WhatsApp or call us. Best restaurant in Ikeja, Lagos.">
+<meta name="keywords" content="best restaurant Lagos, jollof rice Ikeja, Nigerian food near me, amala Lagos, restaurant near me Lagos">
+<title>Mama's Kitchen – Authentic Nigerian Cuisine, Ikeja Lagos</title>
+<link rel="stylesheet" href="styles.css">
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+
+<!-- PROMO BANNER 
+<div class="promo-banner" id="promoBanner">
+  🎉 Friday Special: Buy any 2 plates, get a FREE drink! Valid today only
+  <button class="promo-banner__close" onclick="document.getElementById('promoBanner').style.display='none'">✕</button>
+</div> -->
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav__inner">
+    <div class="nav__logo">Mama's <span>Kitchen</span></div>
+    <ul class="nav__links">
+      <li><a href="#" class="active" onclick="showPage('home',this)">Home</a></li>
+      <li><a href="#" onclick="showPage('menu',this)">Menu</a></li>
+      <li><a href="#" onclick="showPage('order',this)">Order</a></li>
+      <li><a href="#" onclick="showPage('location',this)">Find Us</a></li>
+      <li><a href="#" onclick="showPage('about',this)">About</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================================================================
+     PAGE: HOME
+     ================================================================ -->
+<div class="page active" id="page-home">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__food-art">
+      <div class="food-blob food-blob--1"></div>
+      <div class="food-blob food-blob--2"></div>
+      <div class="food-blob food-blob--3"></div>
+    </div>
+    <div class="hero__plate">
+      <div class="hero__plate-inner"></div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__badge">⭐ #1 Rated Restaurant · Ikeja, Lagos</div>
+      <h1 class="hero__title">
+        Taste the <em>Soul</em><br>of Nigeria
+      </h1>
+      <p class="hero__sub">Fresh daily. Cooked with love. Delivered to your door or enjoyed in our warm dining space.</p>
+      <div class="hero__cta">
+        <a href="https://wa.me/2348012345678?text=Hello%20Mama's%20Kitchen!%20I'd%20like%20to%20place%20an%20order%20please." class="btn btn-wa" target="_blank">
+          <span>💬</span> Order on WhatsApp
+        </a>
+        <a href="tel:+2348012345678" class="btn btn-call">
+          <span>📞</span> Call Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hours strip -->
+  <div class="hours-strip">
+    <span class="hours-strip__dot"></span>
+    <strong>Open Now</strong>
+    &nbsp;Mon–Sun · 7:00 AM – 10:00 PM
+    &nbsp;|&nbsp;
+    📍 No. 14 Allen Avenue, Ikeja, Lagos
+  </div>
+
+  <!-- Popular dishes -->
+  <section class="section section--cream">
+    <div class="container">
+      <div class="tag">🔥 Fan Favourites</div>
+      <h2 class="section-title">Most Popular Dishes</h2>
+      <p class="section-sub">Freshly prepared every day with locally sourced ingredients.</p>
+
+      <div class="dishes-grid">
+        <div class="dish-card" onclick="showPage('menu', null)">
+          <div class="dish-card__img jollof">🍛</div>
+          <div class="dish-card__body">
+            <div class="dish-card__name">Jollof Rice + Chicken</div>
+            <div class="dish-card__desc">Party-style jollof with smoky grilled chicken</div>
+            <div class="dish-card__footer">
+              <div class="dish-card__price">₦3,500</div>
+              <div class="dish-card__badge">⭐ Best Seller</div>
+            </div>
+          </div>
+        </div>
+        <div class="dish-card" onclick="showPage('menu', null)">
+          <div class="dish-card__img fried">🍚</div>
+          <div class="dish-card__body">
+            <div class="dish-card__name">Fried Rice + Turkey</div>
+            <div class="dish-card__desc">Colourful fried rice with seasoned turkey</div>
+            <div class="dish-card__footer">
+              <div class="dish-card__price">₦3,800</div>
+              <div class="dish-card__badge dish-card__badge--hot">🔥 Hot Pick</div>
+            </div>
+          </div>
+        </div>
+        <div class="dish-card" onclick="showPage('menu', null)">
+          <div class="dish-card__img amala">🫕</div>
+          <div class="dish-card__body">
+            <div class="dish-card__name">Amala & Ewedu</div>
+            <div class="dish-card__desc">Soft amala with rich gbegiri & ewedu</div>
+            <div class="dish-card__footer">
+              <div class="dish-card__price">₦2,800</div>
+              <div class="dish-card__badge">⭐ Best Seller</div>
+            </div>
+          </div>
+        </div>
+        <div class="dish-card" onclick="showPage('menu', null)">
+          <div class="dish-card__img suya">🥩</div>
+          <div class="dish-card__body">
+            <div class="dish-card__name">Suya Platter</div>
+            <div class="dish-card__desc">Spiced beef skewers with onion & tomatoes</div>
+            <div class="dish-card__footer">
+              <div class="dish-card__price">₦4,000</div>
+              <div class="dish-card__badge dish-card__badge--hot">🔥 Trending</div>
+            </div>
+          </div>
+        </div>
+        <div class="dish-card" onclick="showPage('menu', null)">
+          <div class="dish-card__img pepper">🍲</div>
+          <div class="dish-card__body">
+            <div class="dish-card__name">Pepper Soup</div>
+            <div class="dish-card__desc">Goat meat in fiery pepper soup spices</div>
+            <div class="dish-card__footer">
+              <div class="dish-card__price">₦3,200</div>
+              <div class="dish-card__badge">⭐ Favourite</div>
+            </div>
+          </div>
+        </div>
+        <div class="dish-card" onclick="showPage('menu', null)">
+          <div class="dish-card__img catfish">🐟</div>
+          <div class="dish-card__body">
+            <div class="dish-card__name">Catfish Pepper Soup</div>
+            <div class="dish-card__desc">Fresh catfish in aromatic broth</div>
+            <div class="dish-card__footer">
+              <div class="dish-card__price">₦4,500</div>
+              <div class="dish-card__badge dish-card__badge--hot">🌟 Premium</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center; margin-top:24px;">
+        <button class="btn btn-outline" onclick="showPage('menu', null)">View Full Menu →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust badges -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="tag">Why Choose Us</div>
+      <h2 class="section-title">Freshness You Can Taste</h2>
+      <div class="trust-row">
+        <div class="trust-item"><div class="trust-item__icon">🌿</div><div class="trust-item__label">Fresh Ingredients Daily</div></div>
+        <div class="trust-item"><div class="trust-item__icon">👨‍🍳</div><div class="trust-item__label">Expert Nigerian Chefs</div></div>
+        <div class="trust-item"><div class="trust-item__icon">🧼</div><div class="trust-item__label">Hygienic Kitchen</div></div>
+        <div class="trust-item"><div class="trust-item__icon">⚡</div><div class="trust-item__label">Fast Delivery</div></div>
+        <div class="trust-item"><div class="trust-item__icon">💬</div><div class="trust-item__label">WhatsApp Ordering</div></div>
+        <div class="trust-item"><div class="trust-item__icon">❤️</div><div class="trust-item__label">Cooked With Love</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section section--cream">
+    <div class="container">
+      <div class="tag">⭐ Reviews</div>
+      <h2 class="section-title">What Our Customers Say</h2>
+      <p class="section-sub">Over 500+ happy customers and counting.</p>
+      <div class="testimonials">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"The jollof rice here is on another level! Reminds me of my mum's cooking. I order every Friday for the whole office. Delivery is always fast and hot."</p>
+          <div class="testi-author">
+            <div class="testi-avatar av-a">A</div>
+            <div>
+              <div class="testi-name">Adaeze Okonkwo</div>
+              <div class="testi-loc">Ikeja, Lagos · Verified Customer</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Best amala I've ever had outside of my grandmother's kitchen. The ewedu and gbegiri combination is perfect. Will definitely come back!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar av-b">B</div>
+            <div>
+              <div class="testi-name">Babatunde Lawal</div>
+              <div class="testi-loc">Ogba, Lagos · Repeat Customer</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Ordered via WhatsApp — so easy! The suya platter was fire. Very hygienic packaging and the food was still steaming when it arrived. 10/10."</p>
+          <div class="testi-author">
+            <div class="testi-avatar av-c">C</div>
+            <div>
+              <div class="testi-name">Chisom Eze</div>
+              <div class="testi-loc">Maryland, Lagos · 5-Star Review</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events teaser -->
+  <section style="padding: 0 0 48px;">
+    <div class="container">
+      <div class="events-card">
+        <div class="events-card__icon">🎊</div>
+        <div>
+          <div class="events-card__title">Events & Catering</div>
+          <div class="events-card__desc">Planning a party, wedding, or corporate event? We've got you covered with premium catering packages.</div>
+          <a href="https://wa.me/2348012345678?text=Hello!%20I'm%20interested%20in%20your%20catering%20services." class="btn btn-wa" target="_blank" style="font-size:0.82rem; padding:10px 18px;">💬 Enquire on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ================================================================
+     PAGE: MENU
+     ================================================================ -->
+<div class="page" id="page-menu">
+  <section class="section">
+    <div class="container">
+      <div class="tag">📋 Full Menu</div>
+      <h2 class="section-title">Our Menu</h2>
+      <p class="section-sub">Freshly cooked daily. Prices include base protein. WhatsApp us for extras.</p>
+
+      <div class="menu-search">
+        <span class="menu-search__icon">🔍</span>
+        <input type="text" placeholder="Search dishes..." id="menuSearch" oninput="filterMenu(this.value)">
+      </div>
+
+      <div class="menu-tabs">
+        <button class="menu-tab active" onclick="filterCategory('all', this)">All</button>
+        <button class="menu-tab" onclick="filterCategory('rice', this)">🍛 Rice</button>
+        <button class="menu-tab" onclick="filterCategory('swallow', this)">🫕 Swallows</button>
+        <button class="menu-tab" onclick="filterCategory('grill', this)">🥩 Grills</button>
+        <button class="menu-tab" onclick="filterCategory('soup', this)">🍲 Soups</button>
+        <button class="menu-tab" onclick="filterCategory('snack', this)">🥟 Snacks</button>
+        <button class="menu-tab" onclick="filterCategory('drink', this)">🥤 Drinks</button>
+      </div>
+
+      <!-- Rice -->
+      <div class="menu-category" data-cat="rice">
+        <div class="menu-cat-title">🍛 Rice Dishes</div>
+
+        <div class="menu-item" data-name="jollof rice chicken">
+          <div class="menu-item__emoji bg-rice">🍛</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Jollof Rice + Chicken</div>
+            <div class="menu-item__desc">Smoky party jollof with grilled or fried chicken. A Nigerian classic.</div>
+            <div class="menu-item__tags"><span class="menu-item__tag tag-bestseller">⭐ Best Seller</span></div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦3,500</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Jollof%20Rice%20%2B%20Chicken." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-name="jollof rice turkey">
+          <div class="menu-item__emoji bg-rice">🍛</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Jollof Rice + Turkey</div>
+            <div class="menu-item__desc">Party jollof with juicy seasoned turkey legs.</div>
+            <div class="menu-item__tags"><span class="menu-item__tag tag-spicy">🌶 Spicy Available</span></div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦4,000</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Jollof%20Rice%20%2B%20Turkey." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-name="fried rice chicken">
+          <div class="menu-item__emoji bg-rice">🍚</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Fried Rice + Chicken</div>
+            <div class="menu-item__desc">Colourful fried rice with vegetables and grilled chicken.</div>
+            <div class="menu-item__tags"><span class="menu-item__tag tag-bestseller">⭐ Best Seller</span></div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦3,500</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Fried%20Rice%20%2B%20Chicken." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-name="white rice stew">
+          <div class="menu-item__emoji bg-rice">🍽️</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">White Rice + Stew & Chicken</div>
+            <div class="menu-item__desc">Plain boiled rice with rich tomato-based stew.</div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦3,000</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20White%20Rice%20%2B%20Stew." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-name="coconut rice fish">
+          <div class="menu-item__emoji bg-rice">🥥</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Coconut Rice + Fish</div>
+            <div class="menu-item__desc">Creamy coconut-infused rice with fried mackerel.</div>
+            <div class="menu-item__tags"><span class="menu-item__tag tag-new">✨ New</span></div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦3,800</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Coconut%20Rice." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Swallows -->
+      <div class="menu-category" data-cat="swallow">
+        <div class="menu-cat-title">🫕 Swallows</div>
+
+        <div class="menu-item" data-name="amala ewedu gbegiri">
+          <div class="menu-item__emoji bg-swallow">🫕</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Amala & Ewedu + Gbegiri</div>
+            <div class="menu-item__desc">Smooth amala with rich ewedu and bean soup. Add goat meat or assorted.</div>
+            <div class="menu-item__tags"><span class="menu-item__tag tag-bestseller">⭐ Best Seller</span></div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦2,800</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Amala%20%26%20Ewedu." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-name="pounded yam egusi soup">
+          <div class="menu-item__emoji bg-swallow">🍙</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Pounded Yam & Egusi Soup</div>
+            <div class="menu-item__desc">Smooth pounded yam with rich melon seed soup.</div>
+            <div class="menu-item__tags"><span class="menu-item__tag tag-bestseller">⭐ Best Seller</span></div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦3,200</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Pounded%20Yam%20%26%20Egusi." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-name="eba okra soup assorted">
+          <div class="menu-item__emoji bg-swallow">🫙</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Eba & Okra Soup</div>
+            <div class="menu-item__desc">Freshly made garri with thick okra soup and assorted meat.</div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦2,500</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Eba%20%26%20Okra%20Soup." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-name="semovita banga soup">
+          <div class="menu-item__emoji bg-swallow">🟡</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Semovita & Banga Soup</div>
+            <div class="menu-item__desc">Soft semovita with palm-nut soup. Southern Nigeria favourite.</div>
+            <div class="menu-item__tags"><span class="menu-item__tag tag-new">✨ New</span></div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦3,000</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Semovita%20%26%20Banga%20Soup." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grills -->
+      <div class="menu-category" data-cat="grill">
+        <div class="menu-cat-title">🥩 Grills & BBQ</div>
+
+        <div class="menu-item" data-name="suya platter beef">
+          <div class="menu-item__emoji bg-grill">🥩</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Suya Platter</div>
+            <div class="menu-item__desc">Spiced beef skewers with sliced onions, tomatoes & yaji spice.</div>
+            <div class="menu-item__tags">
+              <span class="menu-item__tag tag-bestseller">⭐ Best Seller</span>
+              <span class="menu-item__tag tag-spicy">🌶 Spicy</span>
+            </div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__old-price">₦4,500</div>
+            <div class="menu-item__price">₦4,000</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Suya%20Platter." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-name="grilled chicken whole">
+          <div class="menu-item__emoji bg-grill">🍗</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Whole Grilled Chicken</div>
+            <div class="menu-item__desc">Marinated whole chicken, grilled to perfection. Served with chips or rice.</div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦8,500</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Whole%20Grilled%20Chicken." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-name="pomo ponmo grilled">
+          <div class="menu-item__emoji bg-grill">🫓</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Grilled Ponmo</div>
+            <div class="menu-item__desc">Seasoned cow skin grilled till chewy and smoky.</div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦1,500</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Grilled%20Ponmo." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soups -->
+      <div class="menu-category" data-cat="soup">
+        <div class="menu-cat-title">🍲 Soups & Stews</div>
+
+        <div class="menu-item" data-name="pepper soup goat meat">
+          <div class="menu-item__emoji bg-soup">🍲</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Goat Meat Pepper Soup</div>
+            <div class="menu-item__desc">Tender goat meat in spiced peppery broth. Medicinal & delicious.</div>
+            <div class="menu-item__tags"><span class="menu-item__tag tag-bestseller">⭐ Best Seller</span></div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦3,200</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Goat%20Meat%20Pepper%20Soup." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-name="catfish pepper soup point kill">
+          <div class="menu-item__emoji bg-soup">🐟</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Catfish Pepper Soup</div>
+            <div class="menu-item__desc">Fresh point-and-kill catfish in aromatic pepper soup. Premium.</div>
+            <div class="menu-item__tags">
+              <span class="menu-item__tag tag-spicy">🌶 Spicy</span>
+              <span class="menu-item__tag tag-promo">🌟 Premium</span>
+            </div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦4,500</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Catfish%20Pepper%20Soup." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Snacks -->
+      <div class="menu-category" data-cat="snack">
+        <div class="menu-cat-title">🥟 Small Chops & Snacks</div>
+
+        <div class="menu-item" data-name="small chops samosa puff puff spring roll">
+          <div class="menu-item__emoji bg-snack">🥟</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Small Chops Combo</div>
+            <div class="menu-item__desc">Puff puff, samosa, spring rolls & peppered gizzard. Perfect for events.</div>
+            <div class="menu-item__tags"><span class="menu-item__tag tag-new">✨ Popular</span></div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦5,000</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Small%20Chops." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-name="moi moi beans cake">
+          <div class="menu-item__emoji bg-snack">🫘</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Moi Moi</div>
+            <div class="menu-item__desc">Steamed bean pudding with egg & fish inside.</div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦800</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Moi%20Moi." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-name="chin chin puff puff">
+          <div class="menu-item__emoji bg-snack">🍩</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Puff Puff</div>
+            <div class="menu-item__desc">Golden fluffy fried dough. Lightly sweetened. 5 pieces.</div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦500</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Puff%20Puff." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Drinks -->
+      <div class="menu-category" data-cat="drink">
+        <div class="menu-cat-title">🥤 Drinks & Beverages</div>
+
+        <div class="menu-item" data-name="chapman cocktail zobo">
+          <div class="menu-item__emoji bg-drink">🍹</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Chapman</div>
+            <div class="menu-item__desc">Classic Nigerian Chapman. Refreshing, fruity, non-alcoholic.</div>
+            <div class="menu-item__tags"><span class="menu-item__tag tag-bestseller">⭐ Fan Fav</span></div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦1,500</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Chapman." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-name="zobo hibiscus drink">
+          <div class="menu-item__emoji bg-drink">🔴</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Zobo Drink</div>
+            <div class="menu-item__desc">Chilled hibiscus drink with ginger, pineapple & cloves.</div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦700</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Zobo%20Drink." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-name="kunu drink grain millet">
+          <div class="menu-item__emoji bg-drink">🥛</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Kunu Aya</div>
+            <div class="menu-item__desc">Chilled tiger nut milk. Nutritious & creamy.</div>
+            <div class="menu-item__tags"><span class="menu-item__tag tag-new">✨ New</span></div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦800</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Kunu%20Aya." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-name="soft drink coke pepsi malt">
+          <div class="menu-item__emoji bg-drink">🥤</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Soft Drinks / Malt</div>
+            <div class="menu-item__desc">Coke, Fanta, Sprite, Malt, Lacasera — chilled.</div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦500</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Soft%20Drink." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-name="water bottled">
+          <div class="menu-item__emoji bg-drink">💧</div>
+          <div class="menu-item__info">
+            <div class="menu-item__name">Bottled Water</div>
+            <div class="menu-item__desc">Chilled Eva, Swan, or table water.</div>
+          </div>
+          <div class="menu-item__right">
+            <div class="menu-item__price">₦200</div>
+            <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order%20Water." target="_blank" class="menu-item__order-btn">💬 Order</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- ================================================================
+     PAGE: ORDER
+     ================================================================ -->
+<div class="page" id="page-order">
+  <section class="section">
+    <div class="container">
+      <div class="order-hero">
+        <div class="order-hero__title">How Would You Like to Order?</div>
+        <div class="order-hero__sub">Pick the easiest method for you. We're ready!</div>
+      </div>
+
+      <div class="order-options">
+        <a href="https://wa.me/2348012345678?text=Hello%20Mama's%20Kitchen!%20I'd%20like%20to%20place%20an%20order%20please.%20Can%20you%20share%20your%20menu%3F" target="_blank" class="order-option">
+          <div class="order-option__icon oi-wa">💬</div>
+          <div class="order-option__info">
+            <div class="order-option__title">Order on WhatsApp</div>
+            <div class="order-option__desc">Tap to open WhatsApp. Send your order directly. Fastest method!</div>
+          </div>
+          <div class="order-option__arrow">→</div>
+        </a>
+
+        <a href="tel:+2348012345678" class="order-option">
+          <div class="order-option__icon oi-call">📞</div>
+          <div class="order-option__info">
+            <div class="order-option__title">Call to Order</div>
+            <div class="order-option__desc">Speak with us directly. We'll take your order over the phone.</div>
+          </div>
+          <div class="order-option__arrow">→</div>
+        </a>
+
+        <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20inquire%20about%20delivery%20to%20my%20location." target="_blank" class="order-option">
+          <div class="order-option__icon oi-delivery">🛵</div>
+          <div class="order-option__info">
+            <div class="order-option__title">Delivery Enquiry</div>
+            <div class="order-option__desc">Ask about delivery to your area & current delivery fees.</div>
+          </div>
+          <div class="order-option__arrow">→</div>
+        </a>
+
+        <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20book%20a%20table%20at%20Mama's%20Kitchen." target="_blank" class="order-option">
+          <div class="order-option__icon oi-table">🍽️</div>
+          <div class="order-option__info">
+            <div class="order-option__title">Reserve a Table</div>
+            <div class="order-option__desc">Book a spot for dine-in. Groups welcome.</div>
+          </div>
+          <div class="order-option__arrow">→</div>
+        </a>
+      </div>
+
+      <div class="order-note">
+        ⏰ <strong>Order hours:</strong> 7:00 AM – 9:30 PM daily<br>
+        🛵 <strong>Delivery:</strong> Within 30–60 minutes depending on your location<br>
+        💳 <strong>Payment:</strong> Bank Transfer, Cash on Delivery, POS available
+      </div>
+
+      <!-- Quick WhatsApp order form -->
+      <div class="order-form">
+        <h3>📝 Send Us a Quick Order</h3>
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="orderName" placeholder="e.g. Adaeze Okonkwo">
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" id="orderPhone" placeholder="e.g. 08012345678">
+        </div>
+        <div class="form-group">
+          <label>Delivery Type</label>
+          <select id="orderType">
+            <option value="delivery">Delivery</option>
+            <option value="pickup">Pickup</option>
+            <option value="dine-in">Dine-In</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Your Order (what dishes + quantity)</label>
+          <textarea id="orderItems" placeholder="e.g. 2x Jollof Rice + Chicken, 1x Chapman, 1x Suya Platter"></textarea>
+        </div>
+        <div class="form-group">
+          <label>Delivery Address (if delivery)</label>
+          <input type="text" id="orderAddress" placeholder="e.g. 5 Allen Avenue, Ikeja">
+        </div>
+        <button class="btn btn-wa" style="width:100%; justify-content:center;" onclick="sendWhatsAppOrder()">
+          💬 Send Order via WhatsApp
+        </button>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- ================================================================
+     PAGE: LOCATION
+     ================================================================ -->
+<div class="page" id="page-location">
+  <section class="section">
+    <div class="container">
+      <div class="tag">📍 Find Us</div>
+      <h2 class="section-title">Visit Mama's Kitchen</h2>
+      <p class="section-sub">Located in the heart of Ikeja – easy to find, impossible to forget.</p>
+
+      <!-- Google Maps embed placeholder – replace src with real embed URL -->
+      <div class="map-real">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3963.9524741985!2d3.3387!3d6.6018!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b93281ca8ad71%3A0x9a61b48e2b069c1b!2sAllen%20Avenue%2C%20Ikeja%2C%20Lagos!5e0!3m2!1sen!2sng!4v1700000000000"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <div style="display:flex; gap:10px; margin-bottom:24px; flex-wrap:wrap;">
+        <a href="https://maps.google.com/?q=14+Allen+Avenue+Ikeja+Lagos" target="_blank" class="btn btn-call" style="flex:1; justify-content:center;">
+          🗺️ Get Directions
+        </a>
+        <a href="https://wa.me/2348012345678?text=Hello!%20I'm%20having%20trouble%20finding%20your%20location.%20Can%20you%20help?" target="_blank" class="btn btn-wa" style="flex:1; justify-content:center;">
+          💬 Ask for Directions
+        </a>
+      </div>
+
+      <div class="info-cards">
+        <div class="info-card">
+          <div class="info-card__icon">📍</div>
+          <div>
+            <div class="info-card__title">Address</div>
+            <div class="info-card__val">No. 14 Allen Avenue, Ikeja, Lagos State, Nigeria<br><em style="font-size:0.75rem;color:#9A6E1A;">Landmark: Opposite GTBank, near Allen Junction</em></div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-card__icon">🕐</div>
+          <div>
+            <div class="info-card__title">Opening Hours</div>
+            <div class="info-card__val">
+              <table class="hours-table">
+                <tr class="today"><td>Monday</td><td>7:00 AM – 10:00 PM ✅ Open</td></tr>
+                <tr><td>Tuesday</td><td>7:00 AM – 10:00 PM</td></tr>
+                <tr><td>Wednesday</td><td>7:00 AM – 10:00 PM</td></tr>
+                <tr><td>Thursday</td><td>7:00 AM – 10:00 PM</td></tr>
+                <tr><td>Friday</td><td>7:00 AM – 11:00 PM</td></tr>
+                <tr><td>Saturday</td><td>8:00 AM – 11:00 PM</td></tr>
+                <tr><td>Sunday</td><td>9:00 AM – 9:00 PM</td></tr>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-card__icon">📞</div>
+          <div>
+            <div class="info-card__title">Contact</div>
+            <div class="info-card__val">
+              <a href="tel:+2348012345678" style="color:var(--clay);font-weight:600;">📞 0801 234 5678</a><br>
+              <a href="tel:+2348098765432" style="color:var(--clay);">📞 0809 876 5432</a> (2nd line)<br>
+              <a href="https://wa.me/2348012345678" target="_blank" style="color:#25D366;font-weight:600;">💬 WhatsApp: 0801 234 5678</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-card__icon">🚗</div>
+          <div>
+            <div class="info-card__title">How to Get Here</div>
+            <div class="info-card__val">
+              From Ikeja Under Bridge, take a bus heading to Allen. Alight at Allen Junction. We're 2 minutes walk from the GTBank on Allen Avenue. Parking available on-site for 10+ cars.
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- ================================================================
+     PAGE: ABOUT
+     ================================================================ -->
+<div class="page" id="page-about">
+  <section class="section">
+    <div class="container">
+      <div class="about-hero">
+        <div class="about-hero__emoji">👩‍🍳</div>
+        <div class="about-hero__title">Our Story</div>
+        <div class="about-hero__sub">From a small kitchen to a Lagos institution — built on love, fresh ingredients & community.</div>
+      </div>
+
+      <div class="story-text">
+        <p><strong>Mama's Kitchen</strong> was born in 2010 in a small home kitchen in Ikeja, Lagos. What started as a way for Mama Adunola to share her late mother's recipes with neighbours quickly grew into something extraordinary.</p>
+        <p>Today, Mama's Kitchen serves over <strong>200 meals daily</strong>, employing 14 local staff and sourcing 90% of our ingredients from Nigerian farmers. We believe that authentic Nigerian cuisine deserves to be celebrated — not compromised.</p>
+        <p>Every pot of jollof rice, every bowl of amala, and every skewer of suya we serve is made with the same care and passion that Mama Adunola put into that first pot over 14 years ago. <strong>Our secret? We cook like we're feeding family.</strong></p>
+      </div>
+
+      <div class="tag">💎 Our Values</div>
+      <div class="values-grid">
+        <div class="value-item">
+          <div class="value-item__icon">🌿</div>
+          <div class="value-item__title">Fresh Daily</div>
+          <div class="value-item__desc">Every ingredient sourced fresh. No reheating yesterday's food.</div>
+        </div>
+        <div class="value-item">
+          <div class="value-item__icon">🇳🇬</div>
+          <div class="value-item__title">Authentically Nigerian</div>
+          <div class="value-item__desc">Traditional recipes, no shortcuts, just real Nigerian taste.</div>
+        </div>
+        <div class="value-item">
+          <div class="value-item__icon">🧼</div>
+          <div class="value-item__title">Hygienic</div>
+          <div class="value-item__desc">NAFDAC-compliant kitchen. Rigorous daily cleaning standards.</div>
+        </div>
+        <div class="value-item">
+          <div class="value-item__icon">🤝</div>
+          <div class="value-item__title">Community First</div>
+          <div class="value-item__desc">We employ locally and support Ikeja farmers and suppliers.</div>
+        </div>
+      </div>
+
+      <div class="hygiene-strip">
+        <div class="hygiene-strip__icon">🛡️</div>
+        <div>
+          <div class="hygiene-strip__title">Our Hygiene Commitment</div>
+          <div class="hygiene-strip__text">Our kitchen passes monthly health inspections. All staff are certified in food safety. We use clean water, NAFDAC-approved packaging, and maintain strict temperature controls from preparation to delivery.</div>
+        </div>
+      </div>
+
+      <div class="tag" style="margin-top:28px;">👨‍🍳 Meet the Team</div>
+      <div class="team-section">
+        <div class="team-member">
+          <div class="team-avatar">👩‍🍳</div>
+          <div>
+            <div class="team-name">Adunola Taiwo (Mama)</div>
+            <div class="team-role">Founder & Head Chef</div>
+            <div class="team-bio">35 years of cooking experience. Trained under her mother in Ibadan, now a legend in Lagos. Oversees every recipe personally.</div>
+          </div>
+        </div>
+        <div class="team-member">
+          <div class="team-avatar">👨‍🍳</div>
+          <div>
+            <div class="team-name">Emeka Nwosu</div>
+            <div class="team-role">Sous Chef – Continental & Grills</div>
+            <div class="team-bio">10 years in Lagos hospitality. Mastery in grills, soups & continental fusion. Responsible for our growing continental menu.</div>
+          </div>
+        </div>
+        <div class="team-member">
+          <div class="team-avatar">👩</div>
+          <div>
+            <div class="team-name">Fatima Danjuma</div>
+            <div class="team-role">Operations & Customer Care</div>
+            <div class="team-bio">Ensures your order arrives on time and every visit exceeds expectations. Your WhatsApp orders go through Fatima!</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center; padding-bottom:16px;">
+        <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20love%20to%20place%20an%20order." target="_blank" class="btn btn-wa" style="margin: 0 auto;">
+          💬 Order Now on WhatsApp
+        </a>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__logo">Mama's <span>Kitchen</span></div>
+    <div class="footer__tagline">Authentic Nigerian Cuisine · Ikeja, Lagos</div>
+    <div class="footer__links">
+      <a href="#" onclick="showPage('home',null)">Home</a>
+      <a href="#" onclick="showPage('menu',null)">Menu</a>
+      <a href="#" onclick="showPage('order',null)">Order</a>
+      <a href="#" onclick="showPage('location',null)">Find Us</a>
+      <a href="#" onclick="showPage('about',null)">About</a>
+    </div>
+    <div style="margin-bottom:12px;">
+      <a href="tel:+2348012345678" style="color:rgba(250,243,232,0.5); font-size:0.78rem;">📞 0801 234 5678</a>
+      &nbsp;·&nbsp;
+      <a href="https://wa.me/2348012345678" style="color:#25D366; font-size:0.78rem;">💬 WhatsApp</a>
+    </div>
+    <div class="footer__copy">© 2024 Mama's Kitchen, Ikeja Lagos · All Rights Reserved<br>
+    Best jollof rice in Lagos · Nigerian restaurant Ikeja · Food delivery Lagos</div>
+  </div>
+</footer>
+
+<!-- STICKY BOTTOM BAR -->
+<div class="bottom-bar">
+  <a href="tel:+2348012345678" class="bottom-bar__btn bb-call">
+    <span>📞</span> Call
+  </a>
+  <a href="https://wa.me/2348012345678?text=Hello!%20I'd%20like%20to%20order." target="_blank" class="bottom-bar__btn bb-wa">
+    <span>💬</span> WhatsApp
+  </a>
+  <a href="https://maps.google.com/?q=14+Allen+Avenue+Ikeja+Lagos" target="_blank" class="bottom-bar__btn bb-dir">
+    <span>🗺️</span> Directions
+  </a>
+  <a href="#" class="bottom-bar__btn bb-menu" onclick="showPage('menu', null)">
+    <span>📋</span> Menu
+  </a>
+</div>
+
+<!-- ============================================================
+     JAVASCRIPT
+     ============================================================ -->
+<script>
+  // ----- Page navigation -----
+  function showPage(id, linkEl) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page-' + id).classList.add('active');
+    document.querySelectorAll('.nav__links a').forEach(a => a.classList.remove('active'));
+    if (linkEl) linkEl.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    return false;
+  }
+
+  // ----- Menu category filter -----
+  function filterCategory(cat, tabEl) {
+    document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
+    tabEl.classList.add('active');
+    document.querySelectorAll('.menu-category').forEach(c => {
+      c.style.display = (cat === 'all' || c.dataset.cat === cat) ? '' : 'none';
+    });
+    document.getElementById('menuSearch').value = '';
+  }
+
+  // ----- Menu search -----
+  function filterMenu(query) {
+    const q = query.toLowerCase().trim();
+    document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
+    document.querySelector('.menu-tab').classList.add('active'); // "All" tab
+
+    document.querySelectorAll('.menu-category').forEach(cat => {
+      let catVisible = false;
+      cat.querySelectorAll('.menu-item').forEach(item => {
+        const name = (item.dataset.name || '').toLowerCase();
+        const match = q === '' || name.includes(q);
+        item.style.display = match ? '' : 'none';
+        if (match) catVisible = true;
+      });
+      cat.style.display = catVisible ? '' : 'none';
+    });
+  }
+
+  // ----- WhatsApp order form -----
+  function sendWhatsAppOrder() {
+    const name = document.getElementById('orderName').value.trim() || 'Customer';
+    const phone = document.getElementById('orderPhone').value.trim();
+    const type = document.getElementById('orderType').value;
+    const items = document.getElementById('orderItems').value.trim();
+    const address = document.getElementById('orderAddress').value.trim();
+
+    if (!items) { alert('Please enter what you would like to order.'); return; }
+
+    let msg = `Hello Mama's Kitchen! 🙋\n\nName: ${name}`;
+    if (phone) msg += `\nPhone: ${phone}`;
+    msg += `\nOrder Type: ${type}`;
+    msg += `\nOrder:\n${items}`;
+    if (address) msg += `\nDelivery Address: ${address}`;
+    msg += `\n\nPlease confirm my order and total. Thank you! 🙏`;
+
+    const encoded = encodeURIComponent(msg);
+    window.open(`https://wa.me/2348012345678?text=${encoded}`, '_blank');
+  }
+
+  // ----- Highlight current nav link on load -----
+  document.querySelector('.nav__links a').classList.add('active');
+</script>
+
+</body>
+</html>
